@@ -1,0 +1,11 @@
+version: 2
+updates:
+  # ci.yml pins actions by commit. Without this they would never move again.
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    groups:
+      actions-minor-patch:
+        patterns: ["*"]
+        update-types: ["minor", "patch"]

@@ -1,0 +1,14 @@
+{
+  "name": "data-proxy",
+  "private": true,
+  "description": "Passes what Pug's browser SDK sends on to Pug, from a path of your own site.",
+  "license": "MIT",
+  "type": "module",
+  "cloudflare": {
+    "bindings": {
+      "PUG_URL": {
+        "description": "Leave it as it is, unless you run Pug on a server of your own. Then enter that server's address."
+      }
+    }
+  }
+}

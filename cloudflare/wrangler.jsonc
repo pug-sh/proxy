@@ -1,0 +1,12 @@
+{
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "data-proxy",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-31",
+  // Your site is where it runs: add a route such as www.example.com/data/* under Settings, Domains & Routes.
+  "workers_dev": false,
+  "preview_urls": false,
+  // Logs would hold your visitors' addresses.
+  "observability": { "enabled": false },
+  "vars": { "PUG_URL": "https://api.pugs.dev" }
+}
